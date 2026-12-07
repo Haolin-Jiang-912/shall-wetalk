@@ -14,11 +14,11 @@ I made **Shall We Talk** to help me in those moments. Before I send the message,
 
 **Let’s talk.**
 
-[简体中文](README.md) · [Download v1.0.1](https://github.com/Haolin-Jiang-912/shall-wetalk/releases/tag/v1.0.1)
+[简体中文](README.md) · [Download v1.0.2](https://github.com/Haolin-Jiang-912/shall-wetalk/releases/tag/v1.0.2)
 
 ## What it does
 
-Shall We Talk is an Agent Skill designed for real conversations in Chinese. Give it a chat excerpt, a screenshot, or a meme you’re thinking of sending. It uses the messages and the context you’ve already provided to help you decide what to say next.
+Shall We Talk is an Agent Skill for everyday conversations across languages. Give it a chat excerpt, a screenshot, or a meme you’re thinking of sending. It uses the messages and context you’ve provided to help you read the tone and decide what to say next. Its examples currently focus on Chinese conversations.
 
 - **Check before you share.** See how the joke might land, whether someone shared something in confidence, or whether you should ask before forwarding it.
 - **Read the tone in context.** Look at what a short reply, a sarcastic comment, or an emoji is responding to. The skill points to the words that support its reading.
@@ -27,19 +27,19 @@ Shall We Talk is an Agent Skill designed for real conversations in Chinese. Give
 
 ## Install
 
-1. Download and extract [shall-wetalk-v1.0.1.zip](https://github.com/Haolin-Jiang-912/shall-wetalk/releases/download/v1.0.1/shall-wetalk-v1.0.1.zip).
-2. Move the entire `social-calibration` folder into your client’s skills directory. Keep `SKILL.md` and `references/` together. For Codex, use `.agents/skills/` in your home directory or in the project where you want to use it. [Codex Skills documentation](https://learn.chatgpt.com/docs/build-skills)
-3. In Codex, invoke `$social-calibration` and attach or paste the messages you want help with.
+1. Download and extract [shall-we-talk-v1.0.2.zip](https://github.com/Haolin-Jiang-912/shall-wetalk/releases/download/v1.0.2/shall-we-talk-v1.0.2.zip).
+2. Move the entire `shall-we-talk` folder into your client’s skills directory. Keep `SKILL.md` and `references/` together. For Codex, use `.agents/skills/` in your home directory or in the project where you want to use it. [Codex Skills documentation](https://learn.chatgpt.com/docs/build-skills)
+3. In Codex, invoke `$shall-we-talk` and attach or paste the messages you want help with.
 
 In a regular chat, you can attach `SKILL.md` and ask the assistant to follow it. Include `references/paired-scenarios.md` if you want to work through the paired exercises.
 
 ## Try it
 
-- “My friend sent this after I made a joke. Are they teasing back, or asking me to stop? Give me one natural reply in Chinese.”
+- “My friend sent this after I made a joke. Are they teasing back, or asking me to stop? Give me one natural reply.”
 - “Can I forward this screenshot to our group? My teammate sent it to me privately.”
 - “I think that came out harsher than I meant. Help me write a short apology.”
 - “Give me a practice scenario and let me answer first.”
 
 ## Requirements
 
-This is an instruction-only skill with no scripts to run. It uses messages and attachments you provide. Screenshots require a client that can read images. The skill instructions and practice examples are in Chinese.
+This is an instruction-only skill with no scripts to run. It uses messages and attachments you provide. Screenshots require a client that can read images. Its practice examples currently focus on Chinese conversations.

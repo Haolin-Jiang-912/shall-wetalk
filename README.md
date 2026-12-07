@@ -14,11 +14,11 @@
 
 **我们聊聊吧。**
 
-[Read in English](README.en.md) · [下载 v1.0.1](https://github.com/Haolin-Jiang-912/shall-wetalk/releases/tag/v1.0.1)
+[Read in English](README.en.md) · [下载 v1.0.2](https://github.com/Haolin-Jiang-912/shall-wetalk/releases/tag/v1.0.2)
 
 ## 能帮你做什么
 
-Shall We Talk 是一个中文社交陪练 Agent Skill。把聊天原话、截图或想发的表情包交给它，它会结合你已经说过的前情判断语气和场合，再给一句你现在就能用的话。
+Shall We Talk 是一款日常对话助手。把聊天原话、截图或想发的表情包交给它，它会结合前情看语气、场合和对方刚才表达的意思，再给一句你现在就能用的话。它支持多种语言，内置案例目前以中文为主。
 
 - **发之前想一想。** 结合聊天截图、表情包和前情，看看笑点落在共同经历上，还是落在对方刚私下坦白的尴尬、隐私或难处上。
 - **给一句能发的话。** 看清对方是在接梗、诉苦、道谢还是提出边界，再按你的口吻给出回应。对方也在享受玩笑时，可以自然接下去。
@@ -27,9 +27,9 @@ Shall We Talk 是一个中文社交陪练 Agent Skill。把聊天原话、截图
 
 ## 安装
 
-1. 下载 [shall-wetalk-v1.0.1.zip](https://github.com/Haolin-Jiang-912/shall-wetalk/releases/download/v1.0.1/shall-wetalk-v1.0.1.zip) 并解压。
-2. 把整个 `social-calibration` 文件夹放进客户端的技能目录，保留里面的 `SKILL.md` 和 `references/`。在 Codex 中，可放进用户主目录的 `.agents/skills/`，或者放进项目里的同名目录来供该项目使用。 [Codex Skills 文档](https://learn.chatgpt.com/docs/build-skills)
-3. 在 Codex 中调用 `$social-calibration`，然后贴上你要分析的内容。
+1. 下载 [shall-we-talk-v1.0.2.zip](https://github.com/Haolin-Jiang-912/shall-wetalk/releases/download/v1.0.2/shall-we-talk-v1.0.2.zip) 并解压。
+2. 把整个 `shall-we-talk` 文件夹放进客户端的技能目录，保留里面的 `SKILL.md` 和 `references/`。在 Codex 中，可放进用户主目录的 `.agents/skills/`，或者放进项目里的同名目录来供该项目使用。 [Codex Skills 文档](https://learn.chatgpt.com/docs/build-skills)
+3. 在 Codex 中调用 `$shall-we-talk`，然后贴上你要分析的内容。
 
 在普通对话里手动使用时，可以上传 `SKILL.md` 并请助手按它帮忙。要做配对练习，可以同时附上 `references/paired-scenarios.md`。
 
