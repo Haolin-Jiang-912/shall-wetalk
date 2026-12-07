@@ -1,22 +1,24 @@
-# Shall WeTalk
+# Shall We Talk
 
-> I feel guilty. I don’t want to feel this way again, and I don’t want someone else to feel it either.
+**The thing I most wish I could take back was something I thought was pretty funny when I said it.**
 
-Sometimes a joke feels like exactly the right thing to say. When I read the chat again later, I see the line I skipped over. It might have taken someone a long time to tell me what they were going through. I was so intent on making them laugh that I nearly forgot why they told me in the first place. They trusted me. The joke passes quickly. Next time, they might think twice about telling me what’s on their mind.
+It’s the line before the joke that I keep coming back to. Someone trusted me enough to tell me something that was hard to say. I was already thinking of a funny reply, and it didn’t occur to me to ask myself why they’d chosen to tell me. Looking back, all I had to do was listen a little longer. I didn’t even give them that.
 
-I named this project **Shall WeTalk** after Eason Chan’s “Shall We Talk.” I hear a familiar kind of regret in that song. You care about someone, and when you finally speak, you say something in anger. The anger subsides. A question you meant to ask, or an apology you owe, keeps getting put off. Then both people fall quiet, each thinking the other has nothing left to say. [Eason Chan’s “Shall We Talk”](https://www.youtube.com/watch?v=1XwxUJB6DJ0)
+Sometimes I think I should just say less next time. But if I keep “I shouldn’t have said that” to myself, the last thing they heard is still the joke. I’ve gone over that moment in my head more times than I can count. They haven’t heard a word of it.
 
-I made this skill to give myself a little time. Before I send a joke, I can read the message above it once more. If I’m still angry, I can say, “I need a minute. Can we talk about this after I’ve cooled down?” And when I’m ready, I can go back and say what I’ve been putting off. If I hurt someone, I can tell them which words I wish I’d chosen differently, then hear what they have to say.
+There’s a bowl of soup in Eason Chan’s “Shall We Talk.” As a child, you don’t want it. Years later, you’re grown up and busy with work. The soup is still there in the song, and the time to sit together and talk has been slipping away. When I hear Lin Xi’s line about the weight of silence and the need to face it, I think about the words I brushed aside with a joke, and the things I’ve let go unspoken ever since. [Eason Chan’s “Shall We Talk”](https://music-tw.line.me/track/2530014001)
 
-I don’t want a moment’s amusement to hurt someone who treated me with sincerity. I’ve spent enough time thinking, *If only I’d said something then.* Next time, while there’s still something to say, I’d like to ask:
+Next time I think of a joke, I want to hear the other person out first. When I’m angry, I can wait until I can explain what’s actually bothering me. Once I’ve thought it through, I can apologize if I owe an apology, and ask if there’s something I want to understand. I don’t want a moment’s amusement to hurt someone who’s been sincere with me. And if I’ve already said too much, I don’t want guilt to swallow the words I still need to say.
 
-**Can we talk?**
+I made **Shall We Talk** to help me in those moments. Before I send the message, I can pause. After I’ve said something I regret, I can think about how to open the conversation again.
 
-[简体中文](README.md) · [Download v1.0.0](https://github.com/Haolin-Jiang-912/shall-wetalk/releases/tag/v1.0.0)
+**Let’s talk.**
+
+[简体中文](README.md) · [Download v1.0.1](https://github.com/Haolin-Jiang-912/shall-wetalk/releases/tag/v1.0.1)
 
 ## What it does
 
-Shall WeTalk is an Agent Skill designed for real conversations in Chinese. Give it a chat excerpt, a screenshot, or a meme you’re thinking of sending. It uses the messages and the context you’ve already provided to help you decide what to say next.
+Shall We Talk is an Agent Skill designed for real conversations in Chinese. Give it a chat excerpt, a screenshot, or a meme you’re thinking of sending. It uses the messages and the context you’ve already provided to help you decide what to say next.
 
 - **Check before you share.** See how the joke might land, whether someone shared something in confidence, or whether you should ask before forwarding it.
 - **Read the tone in context.** Look at what a short reply, a sarcastic comment, or an emoji is responding to. The skill points to the words that support its reading.
@@ -25,7 +27,7 @@ Shall WeTalk is an Agent Skill designed for real conversations in Chinese. Give 
 
 ## Install
 
-1. Download and extract [shall-wetalk-v1.0.0.zip](https://github.com/Haolin-Jiang-912/shall-wetalk/releases/download/v1.0.0/shall-wetalk-v1.0.0.zip).
+1. Download and extract [shall-wetalk-v1.0.1.zip](https://github.com/Haolin-Jiang-912/shall-wetalk/releases/download/v1.0.1/shall-wetalk-v1.0.1.zip).
 2. Move the entire `social-calibration` folder into your client’s skills directory. Keep `SKILL.md` and `references/` together. For Codex, use `.agents/skills/` in your home directory or in the project where you want to use it. [Codex Skills documentation](https://learn.chatgpt.com/docs/build-skills)
 3. In Codex, invoke `$social-calibration` and attach or paste the messages you want help with.
 
